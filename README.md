@@ -35,11 +35,13 @@ The screenshots below show the application being used in the terminal: adding a 
 ## Project Structure
 
 ```text
-student-data-organizer/
+
+student-data-organizer PR-3/
+│
+├── main.py
 ├── README.md
-└── screenshots/
-    ├── student-data-organizer-workflow.webp
-    └── student-data-organizer-update-delete-subjects.webp
+├── Output1.png
+└── Output2.png
 ```
 
 Save the Python source code in a file named `student_data_organizer.py` in the project root.
@@ -49,7 +51,7 @@ Save the Python source code in a file named `student_data_organizer.py` in the p
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/santanugiri799/py_project-3.git
 ```
 
 ### 2. Move into the project directory
